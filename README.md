@@ -31,7 +31,7 @@ An interactive horizontal scrolling showcase featuring characters from the popul
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd sw-2-hori-scroll-proj-show
+   vite-section-animation-dandadan
    ```
 
 2. **Install dependencies**
